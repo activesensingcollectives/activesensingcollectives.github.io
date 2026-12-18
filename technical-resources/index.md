@@ -7,6 +7,11 @@ type: text
 
 This is a constantly updated list of some of our lab's equipment-specific and workflow based know-how and code. 
 
+## Analysis and data organisation pipeline
+We have adopted the TIER-4 data protocol to create structure and organisation in our data processing, analysis and reporting.
+
+Link to the detailed protocol [here](https://www.projecttier.org/tier-protocol/protocol-4-0/)
+
 ## Lab Network-attach storage
 Info on using + accessing the lab's network attached storage [here](https://github.com/activesensingcollectives/device-related/blob/main/AcSeCoLab_NAS/AcSeCoLabNAS.txt)
 
