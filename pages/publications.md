@@ -3,7 +3,7 @@ title: Publications & preprints
 slug: publications
 date: 2024-08-29 18:03:22 UTC+02:00
 ---
-* Doimo, A., Hamann, H., Reina, A., & Beleyur, T. (2026). SonoRo: A swarm robotics platform to study acoustically driven collective behaviour (in press). ANTS 2026.
+* Doimo, A., Hamann, H., Reina, A., & Beleyur, T. (2026). SonoRo: A swarm robotics platform to study acoustically driven collective behaviour ANTS 2026 (J. Swarm Intelligence conference). [paper-link](../ants2026-only-Doimoetal.pdf)
 
 * de Framond, L., Sharp, S. P., Duclos, K., Beleyur, T., & Brumm, H. (2025). Stream noise induces song plasticity and a shift to visual signals in a riverine songbird. Current Biology. [paper-link](https://www.cell.com/current-biology/fulltext/S0960-9822(25)00958-3)
 

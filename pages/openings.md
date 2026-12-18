@@ -9,37 +9,60 @@
 
 
 ## Masters thesis positions 
+Updated: 2026-12-18
 
-### Making microphone self-positioning a reality
+All of the projects below are intended to start at the earliest possible date. A minimum of 6 months commitment is required.
 
-As it is right now, acoustic tracking with multiple mics is very laborous. You have to either use a fixed metal frame and put the mics in predetermined slots, or place the mics flexibly in the field site and then measure their XYZ coordinates laboriously.
+### Exploring echolocation in groups using the Ushichka dataset
+What are echolocating bat groups doing in the field? A lot of the research focus to date has been on studying small groups in lab conditions, or qualitative observations of multi-bat gatherings in the field. The Ushichka dataset represents an attractive Goldilocks option - featuring LiDAR data, multiple thermal cameras and a microphone array. This thesis project will focus on scaling up a series of data pipelines implemented in the past and applying them to the Ushichka dataset including multi-bat video and acoustic tracking, alignment of behavioural trajectories to the natural environment (LiDAR scans), among others. 
 
-Now, imagine if you could just place your mics wherever you wanted, run around the place with a speaker - and out come all the mic XYZ positions! This kind of automatic 'self-positioning' is already a reality in the multi-camera tracking world - but even though algorithms & proof-of-concepts are out there - no usable open-source implementations exist. Having a usable software + hardware workflow that allows microphone self-positioning  has the potential to transform how a lot of people use microphone arrays - from applied to basic science contexts. 
+The thesis will quantify the swarming behaviour recorded at the Orlova Chuka cave over multiple weeks and describe the variety of collective behaviours seen in the Ushichka dataset. 
+The student is expected to bring the following skills: 
 
-<img src="../position_sfspython.png" width="40%"> 
+* Python 
+* Video/audio/LiDAR analysis 
+* Statistical analysis, (even better if includes Bayesian methods)
+* (preferable) Experience with trajectory analysis and animal tracking 
+* (preferable) Database building and management 
 
-*Sample figure from Batstone et al. 2019 ICASSP. Top: The good time-difference-of-arrival fixes across multiple sweeps and channels. Bottom-left:The re-projection residuals for the inferred microphone xyz positions Bottom-right: The inferred speaker positions (red-lines) and microphone xyz coordinates (red-dots).*
+Relevant literature:
 
-In this project you will be implementing & integrating published self-positioning algorithms (coded in MATLAB, C and Python), developing easy to use experimental workflows for audible + ultrasound, and testing self-positioning accuracy through the use of our inhouse Total Station device. The final result will be a Python software package along with an easy to use experimental workflow.
+* Beleyur 2021, Theoretical & empirical investigations of echolocation in bat groups, [thesis link](https://kops.uni-konstanz.de/entities/publication/d04d6910-c1ca-4dc8-9c00-c8ae7930e9ad)
+* Jandeleit, Beleyur, Goldluecke 2024, A target-free approach to estimate thermal camera pose in LiDAR scenes of feature-deficient environments. (CV4Animals 2024 workshop) [link](https://www.activesensingcollectives.com/Jandeleit_et_al_2024_CV4Animals_CVPR-workshop.pdf)
+* Brasar et al. 2026 (ICASSP in review), Multi-bat localization with ad-hoc arrays in reverberant environments
 
-*Who this may interest* Are you interested in Python, sound, and algorithms? Establishing the self-positioning package + workflow is for you! This work will be done with the joint supervision of [Prof. Kalle Astroem (Mathematical Imaging Group, Uni. Lund)](https://portal.research.lu.se/en/persons/kalle-%C3%A5str%C3%B6m/) and Thejasvi.
 
-You will be joining an inter-disciplinary lab with a working knowledge of acoustics, animal behaviour, swarm robotics and scientific software engineering -  check out the rest of the lab's website to get a fuller picture. 
+### The bioacoustics of oilbird echolocation 
+Oilbirds represent a strange deviation from what we think of as echolocation. These chicken-sized birds emit trains of clicks instead of chirps, fly slowly, and also seem to change their echolocation based on the availability of light. However many important details remain unknown: how do they shift their 'acoustic gaze' as they fly and echolocate (beam-aim, source-level, and beam-width)? 
 
-*Project related links*
+This thesis project will be carried out in collaboration with [Prof. Adriana Maldonado-Chaparro](https://adrianamaldonadoc.wixsite.com/home). Building on pilot data from the past years, this project will involve 1) designing a working microphone array to capture acoustic gaze properties of oilbird clicks and 2) building a localisation pipeline that is reverberation tolerant, and able to localise the repetitive click-trains. Conditional on the success of the work with pilot data, there is also the possbility of a field-trip to the cave-site in Colombia. The student is expected to hold the following skillsets:
 
-* [Batstone et al. 2019 ICASSP](https://kops.uni-konstanz.de/entities/publication/a8dc4c95-3162-4a50-a5b2-ef2b3361df7c) - this is a proof-of-concept for discrete ultrasound playbacks done in a cave as part of the Ushichka dataset
-* [Zhayida et al. 2016](https://arxiv.org/abs/1610.02392) - the sweeping description of the Structure From Sound framework developed in Kalle's group - along with tests using continuous audible sounds.
+* Python coding
+* Experience with microphone calibration
+* Experience with multi-channel audio data/processing 
+* (preferred) Familiarity with Bayesian analysis
+* (Preferred, not compulsory) Ability to work in the field/outdoors
 
-Start date: as soon as possible, with a minimum expected 6 months of commitment including possible extensions
+Relevant literature: 
+
+* Beleyur 2026, Model based acoustic gaze inference for behaviour in the field, array design and honest uncertainty estimation https://www.biorxiv.org/content/10.64898/2026.11.19.767943v2
+
+### Neural modelling of the cocktail party nightmare
+Models of the cocktail party nightmare have succeeded in explaining how animals may perceive their own echoes in complex auditory scenes using various strong assumptions like own-echo recognition, object recognition or even using psychoacoustic/behavioural data. What an echolocator does in a group is not trivial from a sensory perspective. Sounds are processed, localised, and finally also perhaps also labelled into relevant and irrelevant sounds. There is much data on the neurobiology of auditory localisation and echolocation, but a neurally based model which implements this knowledge stil doesn't exist. This thesis will involve compiling existing experimental knowledge on how sounds are localised and processed into a sufficiently complex neurally based model to understand how echolocators may be dealing with the cocktail party nightmare. 
+
+This thesis project will be carried out in collaboration with Prof. [Uwe Firzlaff (TUM)](https://portal.fis.tum.de/en/persons/uwe-firzlaff/). The student is expected to be hold the following skillsets: 
+
+* Theoretical neuroscience
+* Python coding 
+* (Optional) familiarity on topics in audition and/or acoustics
+
+### LLM-use policy
+The use of agentic tools is not a given, and is a matter of discussion for each project, and particularly dependent on the stage of the project. This means you are expected to learn, execute, and be familiar with all the key concepts and methods in the work. This policy is a matter of accountability and good scientific conduct.
 
 ### Funding & application for the Masters thesis positions
 Funding: The student will be hired as a [student-assistant (HiWi)](https://search.brave.com/search?q=what+is+a+HiWi) at the University of Konstanz, and will gain student status on registering at the University. Student-status provides a series of benefits and subsidies for life at the University and Konstanz. 
 
-Application: Please reach out to Thejasvi via email. Include your CV and in the email briefly state why this project interests you, along with any relevant skill-sets you bring. 
-
-
-
+Application: Please reach out to Thejasvi via email. Include your CV and in the email briefly state why this project interests you, along with any relevant skill-sets you bring. Also please take a look at the LLM-use policy above and keep that in mind while applying. 
 
 ## Phd/postdoc with your own funding/ideas
 If the ideas and themes of the lab are generally interesting, or you have some ideas you'd like to realise in the form of a PhD/Postdoc or lab visit through your own funding please do get in touch. 
